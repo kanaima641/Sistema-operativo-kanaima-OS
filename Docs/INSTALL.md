@@ -21,7 +21,7 @@ Kanaima-OS es un sistema operativo basado en Debian, diseñado para ser **sobera
 
 ## 📥 Paso 1: Descargar el ISO
 
-1. Ve a la sección **[Releases](https://github.com/tuusuario/kanaima-os/releases)** del repositorio de Kanaima-OS en GitHub.
+1. Ve a la sección **[Releases](https://github.com/kanaima641/kanaima-os/releases)** del repositorio de Kanaima-OS en GitHub.
 2. Descarga el archivo `kanaima-os.iso` (el más reciente).
 3. Verifica que el archivo no esté dañado (si hay un archivo `.sha256`, puedes usarlo para comprobar la integridad).
 
