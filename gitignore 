@@ -1,0 +1,63 @@
+
+---
+
+# .gitignore
+
+```gitignore
+# Archivos temporales del sistema
+*.tmp
+*.log
+*.iso
+*.img
+*.bin
+
+# Archivos de construcción de live-build
+live-image-amd64.hybrid.iso
+binary/
+chroot/
+cache/
+debian-live-*/
+*.build
+*.buildinfo
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+
+# Archivos de usuario (claves, credenciales)
+*.secret
+*.key
+*.pem
+*.crt
+*.csr
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos de entorno virtual
+venv/
+env/
+.env
+.venv
+
+# Archivos de logs
+*.log
+
+# Archivos de pruebas
+test_*.py
+*.test
