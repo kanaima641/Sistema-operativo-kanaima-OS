@@ -35,7 +35,7 @@ Cada hito de esta hoja de ruta está diseñado para acercarnos a esa visión.
 | Firewall básico (UFW) activado | ✅ Completado |
 | Repositorio en GitHub con documentación | ✅ Completado |
 
-**Descarga disponible en:** [Releases](https://github.com/kanaim641/kanaima-os/releases)
+**Descarga disponible en:** [Releases](https://github.com/kanaima641/kanaima-os/releases)
 
 ---
 
