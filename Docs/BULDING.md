@@ -16,7 +16,7 @@ Esta guía explica paso a paso cómo generar el archivo ISO de Kanaima-OS utiliz
 - **Espacio en disco** (al menos 10 GB libres para los archivos temporales).
 - **Paciencia** (el proceso es automatizado, pero es largo).
 
-Si solo quieres instalar Kanaima-OS, descarga el ISO directamente desde la sección de [Releases](https://github.com/tuusuario/kanaima-os/releases) y no necesitas leer esta guía.
+Si solo quieres instalar Kanaima-OS, descarga el ISO directamente desde la sección de [Releases](https://github.com/kanaima641/sistema-operativo-kanaima-os/releases) y no necesitas leer esta guía.
 
 ---
 
